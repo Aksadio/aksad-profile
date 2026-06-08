@@ -1,5 +1,13 @@
 {
   "version": "7",
   "dialect": "mysql",
-  "entries": []
+  "entries": [
+    {
+      "idx": 0,
+      "version": "5",
+      "when": 1780934387886,
+      "tag": "0000_chief_silverclaw",
+      "breakpoints": true
+    }
+  ]
 }
