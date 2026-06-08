@@ -17,6 +17,7 @@ export default function GitHubGallery() {
   const [repos, setRepos] = useState<Repository[]>([]);
   const [filteredRepos, setFilteredRepos] = useState<Repository[]>([]);
   const [loading, setLoading] = useState(true);
+  const [error, setError] = useState<string | null>(null);
   const [selectedLanguage, setSelectedLanguage] = useState<string | null>(null);
   const [sortBy, setSortBy] = useState<'recent' | 'stars'>('recent');
 
@@ -24,8 +25,24 @@ export default function GitHubGallery() {
     const fetchRepos = async () => {
       try {
         setLoading(true);
+        setError(null);
         const response = await fetch('https://api.github.com/users/Aksadio/repos?sort=updated&per_page=20');
+        
+        if (!response.ok) {
+          if (response.status === 403) {
+            throw new Error('GitHub API rate limit exceeded. Please try again later.');
+          } else if (response.status === 404) {
+            throw new Error('GitHub user not found.');
+          } else {
+            throw new Error(`GitHub API error: ${response.status}`);
+          }
+        }
+        
         const data = await response.json();
+        
+        if (!Array.isArray(data)) {
+          throw new Error('Invalid response format from GitHub API.');
+        }
         
         const formattedRepos: Repository[] = data.map((repo: any) => ({
           id: repo.id,
@@ -40,8 +57,10 @@ export default function GitHubGallery() {
 
         setRepos(formattedRepos);
         setFilteredRepos(formattedRepos);
-      } catch (error) {
-        console.error('Error fetching repositories:', error);
+      } catch (err) {
+        const errorMessage = err instanceof Error ? err.message : 'Failed to fetch repositories';
+        setError(errorMessage);
+        console.error('Error fetching repositories:', err);
       } finally {
         setLoading(false);
       }
@@ -165,6 +184,20 @@ export default function GitHubGallery() {
           )}
         </div>
 
+        {/* Error state */}
+        {error && (
+          <div className="bg-destructive/10 border border-destructive/30 rounded-lg p-6 text-center mb-8">
+            <p className="text-destructive font-medium">{error}</p>
+            <Button
+              variant="outline"
+              className="mt-4"
+              onClick={() => window.location.reload()}
+            >
+              Try Again
+            </Button>
+          </div>
+        )}
+
         {/* Loading state */}
         {loading && (
           <div className="flex items-center justify-center py-12">
@@ -232,7 +265,7 @@ export default function GitHubGallery() {
         )}
 
         {/* Empty state */}
-        {!loading && filteredRepos.length === 0 && (
+        {!loading && !error && filteredRepos.length === 0 && (
           <div className="text-center py-12">
             <p className="text-foreground/60 mb-4">No repositories found with the selected filters.</p>
             <Button
@@ -248,7 +281,7 @@ export default function GitHubGallery() {
         )}
 
         {/* View all button */}
-        {!loading && (
+        {!loading && !error && (
           <div className="text-center mt-12">
             <a
               href="https://github.com/Aksadio"
