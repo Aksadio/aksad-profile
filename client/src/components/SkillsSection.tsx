@@ -106,7 +106,7 @@ export default function SkillsSection() {
         <div className="mt-16 grid grid-cols-1 md:grid-cols-3 gap-8">
           {[
             { label: 'Projects Completed', value: '8+' },
-            { label: 'Years Experience', value: '2+' },
+            { label: 'Years Experience', value: '1+' },
             { label: 'Technologies', value: '20+' },
           ].map((stat) => (
             <div key={stat.label} className="text-center">

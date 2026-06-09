@@ -116,7 +116,7 @@ export default function HeroSection() {
         <div className="space-y-6 animate-in fade-in slide-in-from-bottom-4 duration-1000">
           {/* Tagline */}
           <div className="inline-block">
-            <span className="px-4 py-2 rounded-full bg-accent/10 border border-accent/30 text-accent text-sm font-medium">
+            <span className="px-4 py-2 rounded-full bg-accent/10 border border-accent/30 text-accent text-sm font-medium" style={{color: '#39d600'}}>
               Welcome to my digital space
             </span>
           </div>

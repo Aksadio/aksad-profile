@@ -15,28 +15,28 @@ const timelineItems: TimelineItem[] = [
   {
     id: '1',
     type: 'education',
-    title: 'Computer Science',
-    organization: 'University of Chittagong',
-    period: '2022 - Present',
-    description: 'Pursuing a degree in Computer Science with focus on software development and web technologies.',
+    title: 'CS50x',
+    organization: 'edX & IBM',
+    period: '2026 - Present',
+    description: 'Pursuing a degree in Computer Science with focus on Python dev. and web dev.',
     icon: <GraduationCap className="w-6 h-6" />,
   },
   {
     id: '2',
     type: 'experience',
-    title: 'Full Stack Developer',
+    title: 'Prompt Engineering',
     organization: 'Self-Employed',
-    period: '2023 - Present',
-    description: 'Building modern web applications using React, Node.js, and cloud technologies. Specializing in full-stack development.',
+    period: '2026 - Present',
+    description: 'Architecting smart web solutions using foundational programming and prompt engineering. Specializing in AI-driven full-stack workflows.',
     icon: <Briefcase className="w-6 h-6" />,
   },
   {
     id: '3',
     type: 'experience',
-    title: 'Frontend Developer',
-    organization: 'Various Projects',
-    period: '2022 - 2023',
-    description: 'Developed responsive user interfaces and interactive web experiences using modern JavaScript frameworks.',
+    title: 'Python dev.',
+    organization: 'W3',
+    period: '2026 - Present',
+    description: 'Building intelligent web applications using Python, advanced prompt engineering, and automated workflows. Specializing in AI-driven solutions.',
     icon: <Briefcase className="w-6 h-6" />,
   },
 ];
@@ -55,10 +55,7 @@ export default function AboutSection() {
         <div className="max-w-3xl mx-auto mb-16">
           <h2 className="text-4xl md:text-5xl font-bold mb-6">About Me</h2>
           <p className="text-lg text-foreground/70 leading-relaxed">
-            I'm a passionate developer and creator based in Chittagong, Bangladesh. With a strong foundation in
-            computer science and hands-on experience in full-stack development, I'm dedicated to building elegant,
-            performant, and user-centric digital solutions. I believe in continuous learning and staying at the
-            forefront of modern web technologies.
+            Developer and creator focused on building high-performance, AI-driven digital solutions. Leveraging foundational computer science principles via CS50x, with expertise in prompt engineering, automated AI workflows, and building modern applications. Dedicated to continuous growth and mastering next-gen web technologies. Based in Chattogram, Bangladesh.
           </p>
         </div>
 

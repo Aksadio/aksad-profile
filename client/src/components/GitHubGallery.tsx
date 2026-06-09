@@ -290,7 +290,7 @@ export default function GitHubGallery() {
               className="inline-block"
             >
               <Button size="lg" className="bg-accent hover:bg-accent/90 text-accent-foreground">
-                View All Projects on GitHub
+                View on GitHub
               </Button>
             </a>
           </div>

@@ -266,7 +266,7 @@ export default function ContactSection() {
         {/* Direct contact cards */}
         <div className="grid grid-cols-1 md:grid-cols-2 gap-6 mt-12">
           <a
-            href="mailto:aksad.dev.io@gmail.com"
+            href="mailto: aksad.dev.io@gmail.com"
             className="glass rounded-lg p-6 hover:bg-card/80 transition-smooth group"
           >
             <Mail size={32} className="text-accent mb-4 group-hover:scale-110 transition-smooth" />
@@ -281,8 +281,8 @@ export default function ContactSection() {
             className="glass rounded-lg p-6 hover:bg-card/80 transition-smooth group"
           >
             <MessageCircle size={32} className="text-accent mb-4 group-hover:scale-110 transition-smooth" />
-            <h4 className="font-bold mb-2">WhatsApp</h4>
-            <p className="text-foreground/70 text-sm">+880 161 688 0684</p>
+            <h4 className="font-bold mb-2" style={{fontSize: '18px'}}>WhatsApp</h4>
+            <p className="text-foreground/70 text-sm"></p>
           </a>
         </div>
       </div>

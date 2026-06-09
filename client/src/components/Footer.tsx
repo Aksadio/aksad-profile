@@ -12,7 +12,7 @@ export default function Footer() {
     {
       icon: Mail,
       label: 'Email',
-      href: 'mailto:aksad.dev.io@gmail.com',
+      href: 'mailto: aksad.dev.io@gmail.com',
     },
   ];
 
