@@ -13,6 +13,7 @@ import GitHubGallery from "./components/GitHubGallery";
 import ContactSection from "./components/ContactSection";
 import Footer from "./components/Footer";
 import CustomCursor from "./components/CustomCursor";
+import GitHubStats from "./components/GitHubStats";
 
 function Router() {
   return (
@@ -32,6 +33,7 @@ function Portfolio() {
       <HeroSection />
       <AboutSection />
       <SkillsSection />
+      <GitHubStats />
       <GitHubGallery />
       <ContactSection />
       <Footer />

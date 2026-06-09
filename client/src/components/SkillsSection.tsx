@@ -7,26 +7,24 @@ interface Skill {
 }
 
 const skills: Skill[] = [
-  // Frontend
-  { name: 'React', category: 'Frontend', level: 90 },
-  { name: 'TypeScript', category: 'Frontend', level: 85 },
-  { name: 'Tailwind CSS', category: 'Frontend', level: 90 },
-  { name: 'JavaScript', category: 'Frontend', level: 95 },
+  // AI & Automation
+  { name: 'Prompt Engineering', category: 'AI & Automation', level: 95 },
+  { name: 'AI Workflows', category: 'AI & Automation', level: 90 },
+  { name: 'LLM Integration', category: 'AI & Automation', level: 88 },
+  { name: 'Automation Scripts', category: 'AI & Automation', level: 85 },
 
-  // Backend
-  { name: 'Node.js', category: 'Backend', level: 85 },
-  { name: 'Express', category: 'Backend', level: 85 },
-  { name: 'tRPC', category: 'Backend', level: 80 },
-  { name: 'SQL', category: 'Backend', level: 80 },
+  // Programming
+  { name: 'Python', category: 'Programming', level: 90 },
+  { name: 'JavaScript', category: 'Programming', level: 85 },
+  { name: 'TypeScript', category: 'Programming', level: 80 },
 
-  // Tools & Others
-  { name: 'Git', category: 'Tools', level: 90 },
-  { name: 'REST APIs', category: 'Tools', level: 85 },
-  { name: 'Web Performance', category: 'Tools', level: 80 },
-  { name: 'Responsive Design', category: 'Tools', level: 95 },
+  // Tools & APIs
+  { name: 'Gemini API', category: 'Tools & APIs', level: 92 },
+  { name: 'Git', category: 'Tools & APIs', level: 90 },
+  { name: 'Web Performance', category: 'Tools & APIs', level: 85 },
 ];
 
-const categories = ['Frontend', 'Backend', 'Tools'];
+const categories = ['AI & Automation', 'Programming', 'Tools & APIs'];
 
 interface SkillBarProps {
   skill: Skill;
@@ -69,7 +67,7 @@ export default function SkillsSection() {
         <div className="max-w-3xl mb-16">
           <h2 className="text-4xl md:text-5xl font-bold mb-6">Skills & Expertise</h2>
           <p className="text-lg text-foreground/70">
-            A comprehensive overview of my technical skills and proficiencies across different domains.
+            Specialized in AI-driven solutions, prompt engineering, and modern development practices.
           </p>
         </div>
 
